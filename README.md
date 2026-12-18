@@ -73,3 +73,4 @@ All screenshots are in one PDF: [AD-Helpdesk-Tickets-Screenshots.pdf](AD-Helpdes
 |------|-------------|
 | `README.md` | Lab overview and ticket walkthroughs |
 | `AD-Helpdesk-Tickets-Screenshots.pdf` | All 12 screenshots in ticket order, images only |
+
